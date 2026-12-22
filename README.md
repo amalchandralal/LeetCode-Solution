@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0594-longest-harmonious-subsequence](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0594-longest-harmonious-subsequence) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0643-maximum-average-subarray-i](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0643-maximum-average-subarray-i) |
+| [0705-design-hashset](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0705-design-hashset) |
 | [0713-subarray-product-less-than-k](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0724-find-pivot-index) |
 | [0739-daily-temperatures](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0739-daily-temperatures) |
@@ -108,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0496-next-greater-element-i) |
 | [0594-longest-harmonious-subsequence](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0594-longest-harmonious-subsequence) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0599-minimum-index-sum-of-two-lists) |
+| [0705-design-hashset](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0705-design-hashset) |
 | [1122-relative-sort-array](https://github.com/amalchandralal/LeetCode-Solution/tree/master/1122-relative-sort-array) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/amalchandralal/LeetCode-Solution/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/amalchandralal/LeetCode-Solution/tree/master/2099-find-subsequence-of-length-k-with-the-largest-sum) |
@@ -230,6 +232,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0092-reverse-linked-list-ii](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0092-reverse-linked-list-ii) |
 | [0138-copy-list-with-random-pointer](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0138-copy-list-with-random-pointer) |
+| [0705-design-hashset](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0705-design-hashset) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -318,6 +321,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0225-implement-stack-using-queues](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0232-implement-queue-using-stacks) |
 | [0303-range-sum-query-immutable](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0303-range-sum-query-immutable) |
+| [0705-design-hashset](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0705-design-hashset) |
 | [0901-online-stock-span](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0901-online-stock-span) |
 ## Queue
 |  |
@@ -431,4 +435,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0459-repeated-substring-pattern](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0459-repeated-substring-pattern) |
+## Hash Function
+|  |
+| ------- |
+| [0705-design-hashset](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0705-design-hashset) |
 <!---LeetCode Topics End-->

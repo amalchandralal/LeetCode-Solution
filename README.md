@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0594-longest-harmonious-subsequence](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0594-longest-harmonious-subsequence) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0643-maximum-average-subarray-i](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0643-maximum-average-subarray-i) |
+| [0645-set-mismatch](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0645-set-mismatch) |
 | [0697-degree-of-an-array](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0697-degree-of-an-array) |
 | [0705-design-hashset](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0705-design-hashset) |
 | [0713-subarray-product-less-than-k](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0713-subarray-product-less-than-k) |
@@ -110,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0496-next-greater-element-i) |
 | [0594-longest-harmonious-subsequence](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0594-longest-harmonious-subsequence) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0599-minimum-index-sum-of-two-lists) |
+| [0645-set-mismatch](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0645-set-mismatch) |
 | [0697-degree-of-an-array](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0697-degree-of-an-array) |
 | [0705-design-hashset](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0705-design-hashset) |
 | [1122-relative-sort-array](https://github.com/amalchandralal/LeetCode-Solution/tree/master/1122-relative-sort-array) |
@@ -130,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0268-missing-number) |
 | [0594-longest-harmonious-subsequence](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0594-longest-harmonious-subsequence) |
+| [0645-set-mismatch](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0645-set-mismatch) |
 | [0853-car-fleet](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0853-car-fleet) |
 | [1122-relative-sort-array](https://github.com/amalchandralal/LeetCode-Solution/tree/master/1122-relative-sort-array) |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/amalchandralal/LeetCode-Solution/tree/master/2099-find-subsequence-of-length-k-with-the-largest-sum) |
@@ -258,6 +261,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0190-reverse-bits](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0190-reverse-bits) |
 | [0268-missing-number](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0268-missing-number) |
 | [0338-counting-bits](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0338-counting-bits) |
+| [0645-set-mismatch](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0645-set-mismatch) |
 | [2859-sum-of-values-at-indices-with-k-set-bits](https://github.com/amalchandralal/LeetCode-Solution/tree/master/2859-sum-of-values-at-indices-with-k-set-bits) |
 ## Simulation
 |  |

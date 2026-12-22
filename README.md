@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0645-set-mismatch](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0645-set-mismatch) |
 | [0697-degree-of-an-array](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0697-degree-of-an-array) |
 | [0705-design-hashset](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0706-design-hashmap) |
 | [0713-subarray-product-less-than-k](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0724-find-pivot-index) |
 | [0739-daily-temperatures](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0739-daily-temperatures) |
@@ -115,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0697-degree-of-an-array](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0697-degree-of-an-array) |
 | [0705-design-hashset](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0706-design-hashmap) |
 | [1122-relative-sort-array](https://github.com/amalchandralal/LeetCode-Solution/tree/master/1122-relative-sort-array) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/amalchandralal/LeetCode-Solution/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/amalchandralal/LeetCode-Solution/tree/master/2099-find-subsequence-of-length-k-with-the-largest-sum) |
@@ -240,6 +242,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0092-reverse-linked-list-ii](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0092-reverse-linked-list-ii) |
 | [0138-copy-list-with-random-pointer](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0138-copy-list-with-random-pointer) |
 | [0705-design-hashset](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0706-design-hashmap) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -335,6 +338,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0232-implement-queue-using-stacks](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0232-implement-queue-using-stacks) |
 | [0303-range-sum-query-immutable](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0303-range-sum-query-immutable) |
 | [0705-design-hashset](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0706-design-hashmap) |
 | [0901-online-stock-span](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0901-online-stock-span) |
 ## Queue
 |  |
@@ -452,4 +456,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0705-design-hashset](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0706-design-hashmap) |
 <!---LeetCode Topics End-->

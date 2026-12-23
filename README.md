@@ -241,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0819-most-common-word](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0819-most-common-word) |
 | [0821-shortest-distance-to-a-character](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0821-shortest-distance-to-a-character) |
 | [0824-goat-latin](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0824-goat-latin) |
+| [0830-positions-of-large-groups](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0830-positions-of-large-groups) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/amalchandralal/LeetCode-Solution/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/amalchandralal/LeetCode-Solution/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/amalchandralal/LeetCode-Solution/tree/master/1249-minimum-remove-to-make-valid-parentheses) |

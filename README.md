@@ -218,6 +218,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0459-repeated-substring-pattern](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0459-repeated-substring-pattern) |
 | [0482-license-key-formatting](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0482-license-key-formatting) |
 | [0500-keyboard-row](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0500-keyboard-row) |
+| [0504-base-7](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0504-base-7) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0647-palindromic-substrings](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0647-palindromic-substrings) |
@@ -239,6 +240,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0268-missing-number) |
+| [0504-base-7](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0504-base-7) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/amalchandralal/LeetCode-Solution/tree/master/1232-check-if-it-is-a-straight-line) |
 ## Linked List
 |  |

@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0853-car-fleet](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0853-car-fleet) |
 | [0875-koko-eating-bananas](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0875-koko-eating-bananas) |
 | [0929-unique-email-addresses](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0929-unique-email-addresses) |
+| [0944-delete-columns-to-make-sorted](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0944-delete-columns-to-make-sorted) |
 | [1004-max-consecutive-ones-iii](https://github.com/amalchandralal/LeetCode-Solution/tree/master/1004-max-consecutive-ones-iii) |
 | [1122-relative-sort-array](https://github.com/amalchandralal/LeetCode-Solution/tree/master/1122-relative-sort-array) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/amalchandralal/LeetCode-Solution/tree/master/1160-find-words-that-can-be-formed-by-characters) |
@@ -249,6 +250,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0917-reverse-only-letters](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0917-reverse-only-letters) |
 | [0925-long-pressed-name](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0925-long-pressed-name) |
 | [0929-unique-email-addresses](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0929-unique-email-addresses) |
+| [0944-delete-columns-to-make-sorted](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0944-delete-columns-to-make-sorted) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/amalchandralal/LeetCode-Solution/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/amalchandralal/LeetCode-Solution/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/amalchandralal/LeetCode-Solution/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
@@ -489,4 +491,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0705-design-hashset](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0706-design-hashmap) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0944-delete-columns-to-make-sorted](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0944-delete-columns-to-make-sorted) |
 <!---LeetCode Topics End-->

@@ -127,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0706-design-hashmap](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0706-design-hashmap) |
 | [0804-unique-morse-code-words](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0804-unique-morse-code-words) |
 | [0819-most-common-word](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0819-most-common-word) |
+| [0859-buddy-strings](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0859-buddy-strings) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0884-uncommon-words-from-two-sentences) |
 | [0929-unique-email-addresses](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0929-unique-email-addresses) |
 | [1122-relative-sort-array](https://github.com/amalchandralal/LeetCode-Solution/tree/master/1122-relative-sort-array) |
@@ -249,6 +250,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0821-shortest-distance-to-a-character](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0821-shortest-distance-to-a-character) |
 | [0824-goat-latin](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0824-goat-latin) |
 | [0830-positions-of-large-groups](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0830-positions-of-large-groups) |
+| [0859-buddy-strings](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0859-buddy-strings) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0884-uncommon-words-from-two-sentences) |
 | [0917-reverse-only-letters](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0917-reverse-only-letters) |
 | [0925-long-pressed-name](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0925-long-pressed-name) |

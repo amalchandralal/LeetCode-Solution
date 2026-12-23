@@ -85,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0394-decode-string](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0394-decode-string) |
 | [0496-next-greater-element-i](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0739-daily-temperatures) |
+| [0844-backspace-string-compare](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0844-backspace-string-compare) |
 | [0853-car-fleet](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0853-car-fleet) |
 | [0901-online-stock-span](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0901-online-stock-span) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/amalchandralal/LeetCode-Solution/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -198,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0680-valid-palindrome-ii](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0680-valid-palindrome-ii) |
 | [0821-shortest-distance-to-a-character](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0821-shortest-distance-to-a-character) |
+| [0844-backspace-string-compare](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0844-backspace-string-compare) |
 | [0917-reverse-only-letters](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0917-reverse-only-letters) |
 | [0925-long-pressed-name](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0925-long-pressed-name) |
 ## Binary Search
@@ -250,6 +252,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0821-shortest-distance-to-a-character](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0821-shortest-distance-to-a-character) |
 | [0824-goat-latin](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0824-goat-latin) |
 | [0830-positions-of-large-groups](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0830-positions-of-large-groups) |
+| [0844-backspace-string-compare](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0844-backspace-string-compare) |
 | [0859-buddy-strings](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0859-buddy-strings) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0884-uncommon-words-from-two-sentences) |
 | [0917-reverse-only-letters](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0917-reverse-only-letters) |
@@ -311,6 +314,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0067-add-binary) |
+| [0844-backspace-string-compare](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0844-backspace-string-compare) |
 | [3612-process-string-with-special-operations-i](https://github.com/amalchandralal/LeetCode-Solution/tree/master/3612-process-string-with-special-operations-i) |
 ## Dynamic Programming
 |  |

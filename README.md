@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0739-daily-temperatures](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0739-daily-temperatures) |
 | [0804-unique-morse-code-words](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0804-unique-morse-code-words) |
 | [0806-number-of-lines-to-write-string](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0806-number-of-lines-to-write-string) |
+| [0819-most-common-word](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0819-most-common-word) |
 | [0853-car-fleet](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0853-car-fleet) |
 | [0875-koko-eating-bananas](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0875-koko-eating-bananas) |
 | [1004-max-consecutive-ones-iii](https://github.com/amalchandralal/LeetCode-Solution/tree/master/1004-max-consecutive-ones-iii) |
@@ -122,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0705-design-hashset](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0706-design-hashmap) |
 | [0804-unique-morse-code-words](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0804-unique-morse-code-words) |
+| [0819-most-common-word](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0819-most-common-word) |
 | [1122-relative-sort-array](https://github.com/amalchandralal/LeetCode-Solution/tree/master/1122-relative-sort-array) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/amalchandralal/LeetCode-Solution/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/amalchandralal/LeetCode-Solution/tree/master/2099-find-subsequence-of-length-k-with-the-largest-sum) |
@@ -152,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0387-first-unique-character-in-a-string) |
 | [0594-longest-harmonious-subsequence](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0594-longest-harmonious-subsequence) |
+| [0819-most-common-word](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0819-most-common-word) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/amalchandralal/LeetCode-Solution/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/amalchandralal/LeetCode-Solution/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Divide and Conquer
@@ -233,6 +236,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0680-valid-palindrome-ii](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0680-valid-palindrome-ii) |
 | [0804-unique-morse-code-words](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0804-unique-morse-code-words) |
 | [0806-number-of-lines-to-write-string](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0806-number-of-lines-to-write-string) |
+| [0819-most-common-word](https://github.com/amalchandralal/LeetCode-Solution/tree/master/0819-most-common-word) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/amalchandralal/LeetCode-Solution/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/amalchandralal/LeetCode-Solution/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/amalchandralal/LeetCode-Solution/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
